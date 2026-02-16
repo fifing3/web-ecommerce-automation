@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>LG-005 - Scriptless Valid</description>
+   <name>LG-005 - Scriptless Valid</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4ac30616-76c1-466c-bf44-237d86df3812</testCaseGuid>
+</TestCaseEntity>
